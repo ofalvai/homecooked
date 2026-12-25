@@ -83,7 +83,7 @@ rustls = { version = "0.23", default-features = false, features = ["aws-lc-rs", 
 rustls-webpki = { version = "0.103", default-features = false, features = ["aws-lc-rs", "ring", "std"] }
 security-framework = { version = "2", features = ["alpn"] }
 security-framework-sys = { version = "2" }
-smallvec = { version = "1", default-features = false, features = ["const_new"] }
+smallvec = { version = "2", default-features = false, features = ["const_new"] }
 tokio-rustls = { version = "0.26", default-features = false, features = ["aws-lc-rs", "ring", "tls12"] }
 tokio-util = { version = "0.7", features = ["codec", "io-util"] }
 
@@ -101,7 +101,7 @@ hyper-util = { version = "0.1", features = ["client-legacy", "client-proxy", "cl
 native-tls = { version = "0.2", default-features = false, features = ["alpn"] }
 rustls = { version = "0.23", default-features = false, features = ["aws-lc-rs", "aws_lc_rs", "ring", "std", "tls12"] }
 rustls-webpki = { version = "0.103", default-features = false, features = ["aws-lc-rs", "ring", "std"] }
-smallvec = { version = "1", default-features = false, features = ["const_new"] }
+smallvec = { version = "2", default-features = false, features = ["const_new"] }
 tokio-rustls = { version = "0.26", default-features = false, features = ["aws-lc-rs", "ring", "tls12"] }
 tokio-util = { version = "0.7", features = ["codec", "io-util"] }
 
@@ -117,7 +117,7 @@ hyper-util = { version = "0.1", features = ["client-legacy", "client-proxy", "cl
 native-tls = { version = "0.2", default-features = false, features = ["alpn"] }
 rustls = { version = "0.23", default-features = false, features = ["aws-lc-rs", "aws_lc_rs", "ring", "std", "tls12"] }
 rustls-webpki = { version = "0.103", default-features = false, features = ["aws-lc-rs", "ring", "std"] }
-smallvec = { version = "1", default-features = false, features = ["const_new"] }
+smallvec = { version = "2", default-features = false, features = ["const_new"] }
 tokio-rustls = { version = "0.26", default-features = false, features = ["aws-lc-rs", "ring", "tls12"] }
 tokio-util = { version = "0.7", features = ["codec", "io-util"] }
 
